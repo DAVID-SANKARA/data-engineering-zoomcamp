@@ -92,7 +92,7 @@ wget https://github.com/DataTalksClub/nyc-tlc-data/releases/download/misc/taxi_z
 For the trips in November 2025 (lpep_pickup_datetime between '2025-11-01' and '2025-12-01', exclusive of the upper bound), how many trips had a trip_distance of less than or equal to 1 mile?
 
 - 7,853
-- 8,007
+- **8,007**
 - 8,254
 - 8,421
 
@@ -104,7 +104,7 @@ Which was the pick up day with the longest trip distance? Only consider trips wi
 
 Use the pick up time for your calculations.
 
-- 2025-11-14
+- **2025-11-14**
 - 2025-11-20
 - 2025-11-23
 - 2025-11-25
@@ -115,7 +115,7 @@ Use the pick up time for your calculations.
 
 Which was the pickup zone with the largest total_amount (sum of all trips) on November 18th, 2025?
 
-- East Harlem North
+- **East Harlem North**
 - East Harlem South
 - Morningside Heights
 - Forest Hills
@@ -129,7 +129,7 @@ For the passengers picked up in the zone named "East Harlem North" in November 2
 Note: it's tip, not trip. We need the name of the zone, not the ID.
 
 - JFK Airport
-- Yorkville West
+- **Yorkville West**
 - East Harlem North
 - LaGuardia Airport
 
